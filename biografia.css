@@ -1,0 +1,17 @@
+h2 {
+    font-size: 20px;
+} 
+p {
+    font-size: 20px;
+} 
+
+div {
+    background-color: rgb(174, 248, 248); 
+    border-radius: 20px; 
+    padding: 10px; 
+    border-style: solid ;
+    
+} 
+h1{
+    text-align: center;
+} 
